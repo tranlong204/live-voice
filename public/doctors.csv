@@ -1,0 +1,13 @@
+practitioner,time,available
+Dr. Smith,2025-09-18 10:00,yes
+Dr. Smith,2025-09-18 10:30,no
+Dr. Nguyen,2025-09-18 11:00,yes
+Dr. Nguyen,2025-09-18 11:30,yes
+Dr. Nguyen,2025-09-18 15:00,yes
+Dr. Lai,2025-09-18 16:00,yes
+Dr. Smith,2025-09-19 10:00,yes
+Dr. Smith,2025-09-19 10:30,yes
+Dr. Nguyen,2025-09-19 11:00,yes
+Dr. Nguyen,2025-09-19 11:30,yes
+Dr. Nguyen,2025-09-19 15:00,yes
+Dr. Lai,2025-09-19 16:00,yes
